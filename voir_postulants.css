@@ -1,0 +1,87 @@
+/* --- CARTES OUVRIERS --- */
+.card-ouvrier {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+}
+
+.photo-profil {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #e0e0e0;
+    border: 2px solid #2e7d32;
+}
+
+.placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    color: #666;
+}
+
+.info-ouvrier {
+    flex-grow: 1;
+}
+
+.info-ouvrier h3 {
+    margin: 0 0 5px 0;
+    color: #333;
+}
+
+.note {
+    color: #fbc02d;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+/* --- BADGES DE STATUT --- */
+.status-badge {
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+
+.Encours { background: #fff3e0; color: #ef6c00; }
+.Accepte { background: #e8f5e9; color: #2e7d32; }
+.Refuse { background: #ffebee; color: #c62828; }
+
+/* --- BOUTONS D'ACTION --- */
+.actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    width: 100px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-accepter {
+    background-color: #2e7d32;
+}
+
+.btn-refuser {
+    background-color: #d32f2f;
+}
+
+button:hover {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
